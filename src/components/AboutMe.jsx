@@ -4,7 +4,7 @@ import flecha from '../assets/Vector.svg'
 
 function AboutMe(){
     return(
-        <div>
+        <div id="about-me">
             <h1>SOBRE MI</h1>
             <p>Ingeniero de Sistemas próximo a graduarse, apasionado por el desarrollo backend,
             las APIs y la inteligencia artificial. Me gusta construir soluciones escalables y aprender nuevas tecnologías constantemente.</p>

@@ -3,6 +3,7 @@ import Hero from './components/Hero'
 import NavbarHeader from './components/Navbar'
 import AboutMe from './components/AboutMe'
 import Projects from './components/Projects'
+import Stack from './components/Stack'
 
 function App() {
 
@@ -19,6 +20,9 @@ function App() {
       </section>
       <section>
         <AboutMe/>
+      </section>
+      <section>
+        <Stack/>
       </section>
     </div>
   );

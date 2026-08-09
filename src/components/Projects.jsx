@@ -14,7 +14,7 @@ import capp3 from '../assets/pantallazos/Rectangle 2.svg'
 
 function Projects(){
     return(
-        <div>
+        <div id="projects"> 
             <h1>Proyectos Relevantes</h1>
             <div>
                 <h3>Sistema de Gestión y Predicción de Inventarios con Machine Learning</h3>
