@@ -7,6 +7,10 @@ import css from '../assets/tecnologias/skill-icons_css.svg'
 import docker from '../assets/tecnologias/skill-icons_docker.svg'
 import springboot from '../assets/tecnologias/skill-icons_spring-light.svg'
 import mysql from '../assets/tecnologias/skill-icons_mysql-dark.svg'
+import capp1 from '../assets/pantallazos/Rectangle 7.svg'
+import capp2 from '../assets/pantallazos/Rectangle 6.svg'
+import capp3 from '../assets/pantallazos/Rectangle 2.svg'
+
 
 function Projects(){
     return(
@@ -23,8 +27,8 @@ function Projects(){
                     <li>Autenticación JWT</li>
                     <li>Despliegue en Docker.</li>
                 </ul>
-                <img></img>
-                <a href="https://github.com/Gover-W/ProyectoGrado-backend" target="_blank" rel="noopener noreferrer"> Ver repositorio</a>
+                <img src={capp1} alt="Captura de pantalla del proyecto" />
+                <a href="https://github.com/Gover-W/ProyectoGrado-backend" target="_blank" rel="noopener noreferrer"> <br/>Ver repositorio</a>
                 <h3>Tecnologias usadas</h3>
                 <img src={python} alt="Python" />            
                 <img src={fastapi} alt="FastAPI" />            
@@ -35,8 +39,8 @@ function Projects(){
             <div>
                 <h3>Foro Academico para la gestion de topicos </h3>
                 <p>Desarrollo de scripts y endpoints para una API REST de gestión de tópicos de un foro académico. Construida con Java 17, Spring Boot 3, Spring Data JPA, Spring Security, Flyway y MySQL 8, con control de versiones en Git/GitHub y documentación de los desarrollos realizado</p>
-                <img></img>
-                <a href="https://github.com/Gover-W/ProyectoGrado-backend" target="_blank" rel="noopener noreferrer"> Ver repositorio</a>
+                <img src={capp2} alt="Captura de pantalla del proyecto" />
+                <a href="https://github.com/Gover-W/ProyectoGrado-backend" target="_blank" rel="noopener noreferrer"> <br/>Ver repositorio</a>
                 <h3>Tecnologias usadas</h3>
                 <img src={java} alt="Java" />            
                 <img src={springboot} alt="Spring Boot" />            
@@ -45,8 +49,8 @@ function Projects(){
             <div>
                 <h3>Biblioteca Spring App con Gutendex</h3>
                 <p>Aplicación para la gestión de un catálogo de libros, integrando datos desde la API pública de Gutendex mediante servicios REST y JSON, con consultas sobre base de datos PostgreSQL.</p>
-                <img></img>
-                <a href="https://github.com/Gover-W/ProyectoGrado-backend" target="_blank" rel="noopener noreferrer"> Ver repositorio</a>
+                <img src={capp3} alt="Captura de pantalla del proyecto" />
+                <a href="https://github.com/Gover-W/ProyectoGrado-backend" target="_blank" rel="noopener noreferrer"> <br/>Ver repositorio</a>
                 <h3>Tecnologias usadas</h3>
                 <img src={java} alt="Java" />            
                 <img src={springboot} alt="Spring Boot" />            
