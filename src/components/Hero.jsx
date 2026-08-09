@@ -13,6 +13,7 @@ function Hero(){
             <h2>Software Developer Jr & <br /> Machine Learning Enthusiast</h2>
             <h3>Construyo APIs, automatizo procesos y desarrollo <br /> soluciones de Machine Learning con Python y Java.</h3>
             <img src={perfil} alt="Perfil" />
+            <p><i>"si puedes imaginarlo, puedes programarlo"</i> <br/> -Alejandro Sanchez</p>
             <div>
                 <a href="https://github.com/gover-w" target="_blank" rel="noopener noreferrer">
                     <img src={logoGithub} alt="GitHub" />
