@@ -1,6 +1,7 @@
 import './App.css'
 import Hero from './components/Hero'
 import NavbarHeader from './components/Navbar'
+import AboutMe from './components/AboutMe'
 
 function App() {
 
@@ -11,6 +12,9 @@ function App() {
       </div>
       <section>
         <Hero/>
+      </section>
+      <section>
+        <AboutMe/>
       </section>
     </div>
   );
