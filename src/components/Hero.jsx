@@ -3,6 +3,7 @@ import logoLinkedin from '../assets/mdi_linkedin.svg';
 import logoEmail from '../assets/ic_baseline-email.svg';
 import logoDownload from '../assets/mingcute_download-fill.svg';
 import cv from '../assets/CV_Juan_Camilo_Aleman_Desarrollador_Junior.pdf'
+import perfil from '../assets/Rectangle 1.svg'
 
 
 function Hero(){
@@ -11,7 +12,7 @@ function Hero(){
             <h1>Hola, soy Juan Aleman</h1>
             <h2>Software Developer Jr & <br /> Machine Learning Enthusiast</h2>
             <h3>Construyo APIs, automatizo procesos y desarrollo <br /> soluciones de Machine Learning con Python y Java.</h3>
-            <img src= />
+            <img src={perfil} alt="Perfil" />
             <div>
                 <a href="https://github.com/gover-w" target="_blank" rel="noopener noreferrer">
                     <img src={logoGithub} alt="GitHub" />
